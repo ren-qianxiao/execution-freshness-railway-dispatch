@@ -58,8 +58,6 @@ After running the full benchmark, use `python -B scripts/verify_artifact.py --be
 | Table 13A | [freshness_sim.py](scripts/freshness_sim.py), [corr_experiment.py](scripts/corr_experiment.py) | Table 6 pre-delivery columns and Table 7 correlated beyond-bound results |
 | Table 13B matched cutoff | [run_matched_experiments.py](scripts/run_matched_experiments.py) | [matched_decisions_summary.csv](results/matched_decisions_summary.csv), [per-seed counts](results/matched_decisions_per_seed.csv), [matched configuration](results/matched_config.json) |
 
-The Table 7 PUSH availability estimates in the archive are **0.5532 ± 0.0144** at 30 minutes and **0.2971 ± 0.0219** at 120 minutes. These apply to the correlated-revocation experiment. The main simulation in Table 6 gives 0.5838 and 0.3097.
-
 ## Output paths
 
 | Command | Generated outputs |

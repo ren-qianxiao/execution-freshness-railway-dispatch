@@ -20,12 +20,12 @@ All station indexes, command identifiers, execution times, outage traces, revoca
 
 ### Figure 7
 
-- Panel (a) uses `feasibility_boundary_grid`. The 72 cells store `m_off`, `l_max`, and `l_cfg` in minutes, the simulated and analytical availability fractions, the simulated 95% CI half-width `sim_ci`, and indicators for the 75% and 85% targets. The release computes `sim_ci` using 20 seeds and 19 degrees of freedom. Earlier drafts used the 50-seed critical value here. The contours use the cell means.
+- Panel (a) uses `feasibility_boundary_grid`. The 72 cells store `m_off`, `l_max`, and `l_cfg` in minutes, the simulated and analytical availability fractions, the simulated 95% CI half-width `sim_ci` (computed over 20 seeds with 19 degrees of freedom), and indicators for the 75% and 85% targets. The contours use the cell means.
 - Panel (b) uses the `off30` pre-delivery rows of `mediation_variables`. `fp_stale_blocked_per_1k` and `tp_stale_blocked_per_1k` contain false-expiry refusals and true stale blocks per 1,000 eligible orders. `mean_auth_age_off_min` is the mean accepted offline attachment age in minutes.
 
 ## Matched cutoff, payload, and dual watermarks
 
-`matched_config.json` records the historical Python and NumPy versions, then-current generator checksum, 50 pairs of trials per setting, and the shared timing and byte assumptions. A replay records the current versions and the checksum of the distributed generator file. This release changes the output handling and the separate Figure 7(a) interval calculation. The matched workload generator and the matched summaries reproduce the original values.
+`matched_config.json` records the historical Python and NumPy versions, generator checksum, 50 pairs of trials per setting, and the shared timing and byte assumptions. A replay records the current versions and the checksum of the distributed generator file, and reproduces the original matched workload and summary values.
 
 - The matched decision files cross two outage medians, two delivery modes, two clock settings and three schemes. `eligible`, `executed_eligible`, `stale`, `beyond`, and their aggregate totals are counts. The summaries use means and 95% CI half-widths of per-seed ratios. The IMT and expiring CRL share installed views and a cutoff predicate in this carrier control.
 - A matched payload event is one station’s installation at an `event_min` from shift start. `phase` distinguishes `initial`, `periodic` and `recovery`. `active_proofs`, `new_revocations`, and `imt_epoch_headers` are item counts. `*_bytes` and `*_payload_sec` give application payload and estimated transfer time at 64,000 bit/s. The phase summaries report mean seconds per event and mean summed bytes per station per shift. Table 11 uses pre-delivery, 10,000 initial revocations, zero pending proofs at bootstrap, and a compatible warm base for delta CRL at routine recovery. Payload estimates exclude link framing.
