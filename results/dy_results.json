@@ -1,0 +1,51 @@
+{
+  "model_bounds": {
+    "L": 2,
+    "DELTA": 1,
+    "T_MAX": 5,
+    "max_epochs": 4,
+    "stations": 2,
+    "commands": 3
+  },
+  "explored_states": 362816,
+  "explored_transitions": 2102739,
+  "runtime_sec": 7.439,
+  "invariants": {
+    "INV_FRESHNESS": {
+      "violations": 0,
+      "status": "PASS"
+    },
+    "INV_NO_MIX_MATCH": {
+      "violations": 0,
+      "status": "PASS"
+    },
+    "INV_SUPERSESSION": {
+      "violations": 0,
+      "status": "PASS"
+    },
+    "INV_EQUIVOCATION_ROLLBACK": {
+      "violations": 0,
+      "status": "PASS"
+    },
+    "INV_CLOCK_SAFETY": {
+      "violations": 0,
+      "status": "PASS"
+    },
+    "INV_ONE_SHOT": {
+      "violations": 0,
+      "status": "PASS"
+    }
+  },
+  "adversary_checks_stats": {
+    "accept_attempts": 316287,
+    "mix_match_blocked": 1375667,
+    "rollback_blocked": 1641793,
+    "equivocation_detected": 202849,
+    "stale_blocked": 142560,
+    "clock_rollback_blocked": 205317,
+    "wrong_station_blocked": 1375667,
+    "delayed_epoch_dropped": 248701,
+    "one_shot_replays_blocked": 427328,
+    "superseded_blocked": 1608372
+  }
+}

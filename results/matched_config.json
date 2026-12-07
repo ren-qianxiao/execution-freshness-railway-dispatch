@@ -1,0 +1,19 @@
+{
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "workload_generator_sha256": "9f9594bab40e1128b90ca7e4f3aaa1febce1b80949d048eb67bf188b2b0b8292",
+  "seeds": 50,
+  "station_count": 6,
+  "shift_min": 480.0,
+  "period_min": 14.75,
+  "lease_min": 29.5,
+  "business_cutoff_min": 30.0,
+  "commit_delay_sec": 1.0,
+  "late_clock_sec": 29.0,
+  "payload_bps": 64000,
+  "epoch_crl_header_B": 153,
+  "initial_revocations": 10000,
+  "imt_proof_B": 516,
+  "crl_entry_B": 32,
+  "imt_short_log_delta_entry_B": 36
+}

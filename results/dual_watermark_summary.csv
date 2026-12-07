@@ -1,0 +1,3 @@
+﻿outage_median_min,seeds,unaffected_eligible_probes,strict_single_false_refusals,dual_false_refusals,pre_recovery_attachment_probes,strict_single_rejects_after_commit,dual_rejects_after_commit
+30,50,31391,28325,0,4386,4386,4386
+120,50,18030,16096,0,839,839,839

@@ -1,0 +1,109 @@
+{
+  "provenance": {
+    "description": "Selected environment, loopback and modeled gap-pull fields re-exported from a separate historical Windows desktop run.",
+    "source_archive_sha256": "abbd3eb6b88ca24b207e0b4e83b523f6ebe2753c0d5ac3759939811e1a837c37",
+    "paper_timing_source": "proto_results_v2.json"
+  },
+  "platform": {
+    "cpu": "AMD Ryzen 7 7840H with Radeon 780M Graphics",
+    "logical_cores": 16,
+    "ram_gb": 31.2,
+    "os": "Windows 10 (10.0.26200)",
+    "python": "3.11.9",
+    "openssl": "OpenSSL 3.5.5 27 Jan 2026"
+  },
+  "tcp_loopback": {
+    "trials": 100,
+    "injected_rtt_ms": 20.0,
+    "station_local_verify_and_ack_ms": [
+      1.459,
+      0.0466
+    ],
+    "e2e_transaction_with_rtt_ms": [
+      22.2675,
+      0.0613
+    ],
+    "wire_frame_bytes_mean": 2019.9
+  },
+  "tcp_loopback_300ms_rtt": {
+    "trials": 20,
+    "injected_rtt_ms": 300.0,
+    "station_local_verify_and_ack_ms": [
+      1.4356,
+      0.0918
+    ],
+    "e2e_transaction_with_rtt_ms": [
+      302.2162,
+      0.1435
+    ],
+    "wire_frame_bytes_mean": 2017.2
+  },
+  "gap_resync_stress": [
+    {
+      "mode": "immediate_per_revoke",
+      "loss_rate": 0.01,
+      "total_epochs_8h": 736,
+      "total_gap_pulls_30sta": 214,
+      "total_gap_bytes_30sta": 40420,
+      "gap_64kbps_pct": 0.0175,
+      "concurrent_30sta_30m_recovery_bytes": 258360,
+      "concurrent_30sta_gsmr_sec": 32.295,
+      "concurrent_30sta_lter_sec": 1.0334
+    },
+    {
+      "mode": "immediate_per_revoke",
+      "loss_rate": 0.05,
+      "total_epochs_8h": 736,
+      "total_gap_pulls_30sta": 1018,
+      "total_gap_bytes_30sta": 201348,
+      "gap_64kbps_pct": 0.0874,
+      "concurrent_30sta_30m_recovery_bytes": 258360,
+      "concurrent_30sta_gsmr_sec": 32.295,
+      "concurrent_30sta_lter_sec": 1.0334
+    },
+    {
+      "mode": "immediate_per_revoke",
+      "loss_rate": 0.1,
+      "total_epochs_8h": 736,
+      "total_gap_pulls_30sta": 1979,
+      "total_gap_bytes_30sta": 412096,
+      "gap_64kbps_pct": 0.1789,
+      "concurrent_30sta_30m_recovery_bytes": 258360,
+      "concurrent_30sta_gsmr_sec": 32.295,
+      "concurrent_30sta_lter_sec": 1.0334
+    },
+    {
+      "mode": "micro_batch_1s",
+      "loss_rate": 0.01,
+      "total_epochs_8h": 730,
+      "total_gap_pulls_30sta": 189,
+      "total_gap_bytes_30sta": 35720,
+      "gap_64kbps_pct": 0.0155,
+      "concurrent_30sta_30m_recovery_bytes": 258360,
+      "concurrent_30sta_gsmr_sec": 32.295,
+      "concurrent_30sta_lter_sec": 1.0334
+    },
+    {
+      "mode": "micro_batch_1s",
+      "loss_rate": 0.05,
+      "total_epochs_8h": 730,
+      "total_gap_pulls_30sta": 1054,
+      "total_gap_bytes_30sta": 208680,
+      "gap_64kbps_pct": 0.0906,
+      "concurrent_30sta_30m_recovery_bytes": 258360,
+      "concurrent_30sta_gsmr_sec": 32.295,
+      "concurrent_30sta_lter_sec": 1.0334
+    },
+    {
+      "mode": "micro_batch_1s",
+      "loss_rate": 0.1,
+      "total_epochs_8h": 730,
+      "total_gap_pulls_30sta": 1942,
+      "total_gap_bytes_30sta": 406456,
+      "gap_64kbps_pct": 0.1764,
+      "concurrent_30sta_30m_recovery_bytes": 258360,
+      "concurrent_30sta_gsmr_sec": 32.295,
+      "concurrent_30sta_lter_sec": 1.0334
+    }
+  ]
+}

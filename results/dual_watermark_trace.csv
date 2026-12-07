@@ -1,0 +1,8 @@
+﻿case,e_local,e_sync,e_attachment,lease_ok,in_short_log,execution_state_fresh,dual_accept,strict_single_accept
+before_update,10,10,10,True,False,True,True,True
+unaffected_after_urgent_update,11,10,10,True,False,True,True,False
+revoked_after_urgent_update,11,10,10,True,True,True,False,False
+lease_expired_after_urgent_update,11,10,10,False,False,True,False,False
+recovery_in_progress,12,10,12,True,False,False,False,False
+old_attachment_after_recovery,12,12,10,True,False,True,False,False
+new_attachment_after_recovery,12,12,12,True,False,True,True,True

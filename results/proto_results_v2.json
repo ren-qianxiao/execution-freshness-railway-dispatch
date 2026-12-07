@@ -1,0 +1,263 @@
+{
+  "primitives": {
+    "iterations": 500,
+    "sm2_sign_ms": [
+      0.3182,
+      0.0201
+    ],
+    "sm2_verify_ms": [
+      0.2644,
+      0.0036
+    ],
+    "sm3_hash_ms": [
+      0.0013,
+      0.0002
+    ],
+    "epoch_cert_bytes": 153,
+    "epoch_sign_ms": [
+      0.3345,
+      0.0058
+    ],
+    "epoch_verify_ms": [
+      0.2754,
+      0.0047
+    ]
+  },
+  "imt_scaling": [
+    {
+      "revoked_count": 1000,
+      "tree_depth": 10,
+      "build_ms": 5.45,
+      "proof_bytes": 388,
+      "replica_bytes": 32000,
+      "insert_ms": [
+        0.1456,
+        0.1971
+      ],
+      "prove_ms": [
+        0.0055,
+        0.0004
+      ],
+      "verify_proof_ms": [
+        0.0238,
+        0.0009
+      ],
+      "station_e2e_checks_ms": [
+        0.5785,
+        0.0161
+      ]
+    },
+    {
+      "revoked_count": 10000,
+      "tree_depth": 14,
+      "build_ms": 69.89,
+      "proof_bytes": 516,
+      "replica_bytes": 320000,
+      "insert_ms": [
+        0.0684,
+        0.003
+      ],
+      "prove_ms": [
+        0.0081,
+        0.001
+      ],
+      "verify_proof_ms": [
+        0.0319,
+        0.0012
+      ],
+      "station_e2e_checks_ms": [
+        0.5875,
+        0.0144
+      ]
+    },
+    {
+      "revoked_count": 100000,
+      "tree_depth": 17,
+      "build_ms": 641.72,
+      "proof_bytes": 612,
+      "replica_bytes": 3200000,
+      "insert_ms": [
+        0.0999,
+        0.0067
+      ],
+      "prove_ms": [
+        0.0081,
+        0.0011
+      ],
+      "verify_proof_ms": [
+        0.0359,
+        0.0014
+      ],
+      "station_e2e_checks_ms": [
+        0.5663,
+        0.0138
+      ]
+    },
+    {
+      "revoked_count": 1000000,
+      "tree_depth": 20,
+      "build_ms": 6537.1,
+      "proof_bytes": 708,
+      "replica_bytes": 32000000,
+      "insert_ms": [
+        0.4063,
+        0.035
+      ],
+      "prove_ms": [
+        0.0094,
+        0.002
+      ],
+      "verify_proof_ms": [
+        0.0401,
+        0.0018
+      ],
+      "station_e2e_checks_ms": [
+        0.5626,
+        0.0157
+      ]
+    }
+  ],
+  "external_baselines": {
+    "smt_vs_imt_scaling": [
+      {
+        "revoked_count": 1000,
+        "csmt_build_ms": 9.61,
+        "csmt_proof_bytes": 356,
+        "csmt_insert_ms": [
+          0.041,
+          0.0041
+        ],
+        "csmt_prove_ms": [
+          0.0055,
+          0.0005
+        ],
+        "csmt_verify_ms": [
+          0.018,
+          0.0003
+        ],
+        "smt256_raw_proof_bytes": 8224,
+        "smt256_comp_proof_bytes": 352,
+        "smt256_insert_ms": [
+          1.0712,
+          0.1171
+        ],
+        "smt256_prove_ms": [
+          0.0316,
+          0.0025
+        ],
+        "smt256_verify_ms": [
+          0.4409,
+          0.0077
+        ],
+        "crl_full_bytes": 32000,
+        "crl_full_gsmr_sec": 4.0,
+        "crlite_filter_bytes": 1652,
+        "crlite_gsmr_sec": 0.206
+      },
+      {
+        "revoked_count": 10000,
+        "csmt_build_ms": 96.39,
+        "csmt_proof_bytes": 452,
+        "csmt_insert_ms": [
+          0.0483,
+          0.0034
+        ],
+        "csmt_prove_ms": [
+          0.0089,
+          0.0005
+        ],
+        "csmt_verify_ms": [
+          0.0252,
+          0.0003
+        ],
+        "smt256_raw_proof_bytes": 8224,
+        "smt256_comp_proof_bytes": 480,
+        "smt256_insert_ms": [
+          1.2732,
+          0.1562
+        ],
+        "smt256_prove_ms": [
+          0.8727,
+          0.0246
+        ],
+        "smt256_verify_ms": [
+          0.4557,
+          0.0141
+        ],
+        "crl_full_bytes": 320000,
+        "crl_full_gsmr_sec": 40.0,
+        "crlite_filter_bytes": 15152,
+        "crlite_gsmr_sec": 1.894
+      },
+      {
+        "revoked_count": 100000,
+        "csmt_build_ms": 1041.03,
+        "csmt_proof_bytes": 580,
+        "csmt_insert_ms": [
+          0.0694,
+          0.0111
+        ],
+        "csmt_prove_ms": [
+          0.0101,
+          0.0027
+        ],
+        "csmt_verify_ms": [
+          0.0305,
+          0.0012
+        ],
+        "crl_full_bytes": 3200000,
+        "crl_full_gsmr_sec": 400.0,
+        "crlite_filter_bytes": 150152,
+        "crlite_gsmr_sec": 18.769
+      },
+      {
+        "revoked_count": 1000000,
+        "csmt_build_ms": 11632.38,
+        "csmt_proof_bytes": 645,
+        "csmt_insert_ms": [
+          0.0709,
+          0.0059
+        ],
+        "csmt_prove_ms": [
+          0.0125,
+          0.0048
+        ],
+        "csmt_verify_ms": [
+          0.035,
+          0.0007
+        ],
+        "crl_full_bytes": 32000000,
+        "crl_full_gsmr_sec": 4000.0,
+        "crlite_filter_bytes": 1500152,
+        "crlite_gsmr_sec": 187.519
+      }
+    ],
+    "center_refresh_comparison": {
+      "N": 10000,
+      "M_commands": 2400,
+      "n_stations": 30,
+      "ours_imt_ms": 12.62,
+      "ours_imt_shared_bytes": 1315353,
+      "sls_resign_2400_ms": 737.9,
+      "sls_resign_bytes": 170400,
+      "bitmap_cust_30sta_ms": 9.32,
+      "csmt_batch_ms": 28.34,
+      "csmt_avg_proof_bytes": 489.0,
+      "smt256_batch_ms": 1567.66,
+      "smt256_comp_avg_bytes": 500.8,
+      "smt256_raw_shared_bytes": 19814553
+    }
+  },
+  "control_plane_ablation": {
+    "mixed_2000_pkts_80pct_flood": {
+      "prescreen_on_total_ms": 223.113,
+      "prescreen_off_total_ms": 1315.968,
+      "speedup_x": 5.9
+    },
+    "invalid_800_flood_only": {
+      "prescreen_on_per_pkt_us": 0.48,
+      "prescreen_off_per_pkt_us": 535.63,
+      "speedup_x": 1113.28
+    }
+  }
+}
